@@ -4,11 +4,10 @@
 
 | Member | Role | Responsibilities |
 |---|---|---|
-| Member 1 | Leader | Coordinate the group and monitor progress. |
-| Member 2 | Documentation | Prepare project documents. |
-| Member 3 | Designer | Create the application wireframe. |
-| Member 4 | Programmer | Plan program functions and data storage. |
-| Member 5 | Repository Manager | Organize and update GitHub. |
+| Jethro | Leader | Coordinate the group and monitor progress, and ensure tasks are completed on schedule. |
+| Alexisse | Documentation | Prepare project documents, write reports, and organize meeting notes. |
+| Jerich | Designer | Create the application wireframe, design the interface, and plan the user experience. |
+| Liam | Programmer | Plan program functions and data storage, code features, and manage Github repository. |
 
 ## Project Timeline
 
