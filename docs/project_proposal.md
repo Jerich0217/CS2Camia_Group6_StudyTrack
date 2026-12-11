@@ -1,13 +1,13 @@
-StudyTrack: Student Study and Task Management Application
+# StudyTrack: Student Study and Task Management Application
 
-1. Project Introduction
+## 1. Project Introduction
 StudyTrack is an application designed to help students organize their academic responsibilities, including assignments, projects, examinations, and study sessions.
 
-2. Problem Statement
+## 2. Problem Statement
 Students often struggle to manage multiple academic tasks with different deadlines. This can lead to forgotten assignments, missed deadlines, and disorganized schedules.
 StudyTrack aims to solve this problem by providing one application where students can organize and monitor their academic responsibilities.
 
-3. Project Objectives
+## 3. Project Objectives
 
 - Organize academic tasks and activities.
 - Monitor assignment deadlines.
@@ -15,10 +15,10 @@ StudyTrack aims to solve this problem by providing one application where student
 - Record study sessions.
 - Generate useful academic statistics.
 
-4. Target Users
+## 4. Target Users
 The application is designed primarily for students who want to manage their academic responsibilities more efficiently.
 
-5. Main Features
+## 5. Main Features
 
 1. Add Task
 2. View Tasks
@@ -31,7 +31,7 @@ The application is designed primarily for students who want to manage their acad
 9. View Statistics
 10. Save and Load Data
 
-6. Programming Concepts
+## 6. Programming Concepts
 
 - Functions and Arguments
 - Iterative Control Structures
@@ -41,8 +41,8 @@ The application is designed primarily for students who want to manage their acad
 - JSON File Handling
 - Input Validation
 
-7. Data Storage
+## 7. Data Storage
 StudyTrack will use JSON files to store academic tasks and study session records. This allows information to remain saved even after the application is closed.
 
-8. Expected Outcomes
+## 8. Expected Outcomes
 The completed application is expected to help students manage their academic responsibilities, monitor their progress, and understand their study habits through organized records and statistical summaries.
